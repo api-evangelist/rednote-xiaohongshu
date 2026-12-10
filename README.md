@@ -72,6 +72,10 @@ RedNote, known in China as Xiaohongshu (小红书, "Little Red Book"), is a Shan
 
 Everything profiled for RedNote (Xiaohongshu) is published on APIs.io rather than in this repository. Start at the provider page — **[apis.io/providers/rednote-xiaohongshu/](https://apis.io/providers/rednote-xiaohongshu/)** — or go straight to one of the APIs or properties below.
 
+### APIs (1)
+
+- [Open Platform](https://apis.io/apis/rednote-xiaohongshu/open-platform/) — Open platform for RedNote (Xiaohongshu) providing APIs for merchants and developers.
+
 ### Published properties
 
 Each property below is a page on APIs.io carrying the machine-readable artifact and what it says.
@@ -80,18 +84,22 @@ Each property below is a page on APIs.io carrying the machine-readable artifact 
 
 Authentication, trust centre, and vulnerability disclosure.
 
-- [Rednote Xiaohongshu Domain Security](https://apis.io/security/rednote-xiaohongshu/rednote-xiaohongshu-domain-security/)
+- [RedNote (Xiaohongshu) Domain Security](https://apis.io/security/rednote-xiaohongshu/rednote-xiaohongshu-domain-security/)
 
 ## Where to find this API
 
 Links to the company's own pages. This repository publishes no copy of their specifications — the canonical document is theirs and lives at the URLs below.
 
 - [Website](https://xiaohongshu.com)
+- [Documentation](https://open.xiaohongshu.com/docs)
+- [API reference](https://open.xiaohongshu.com)
 - [Blog](https://www.xiaohongshu.com:443/blog/)
+- [Terms of service](https://xiaohongshu.com/terms)
+- [Privacy policy](https://xiaohongshu.com/privacy)
 
 ## API Evangelist rating
 
-**Kin Score 3.9** — minimal · rubric 0.24.0 · scored 2026-10-17
+**Kin Score 3.0** — minimal · rubric 0.30.0 · scored 2026-12-05
 
 | Facet | Score |
 |---|---|
@@ -125,8 +133,15 @@ Links to the company's own pages. This repository publishes no copy of their spe
 | Protected Resource Metadata | — |
 | Dynamic Client Registration | — |
 | Agentic Commerce | — |
+| Pagination Ratio | na |
+| Operation Distinctiveness | na |
+| MCP Tool Quality | na |
+| Onboarding Descriptor | — |
+| Dns Aid Index | na |
+| Markdown Negotiation | na |
+| Unattended Agent Grants | na |
 
-**Regulatory alignment 5.9** — Horizontal (data, software, accessibility, platform)
+**Regulatory alignment 0.0** — Horizontal (data, software, accessibility, platform)
 
 The rubric is published at [github.com/api-evangelist/kin-score](https://github.com/api-evangelist/kin-score). The per-check breakdown behind these numbers — which checks were earned, partial or missed — along with score history and how this provider compares to its peers, is available at [apis.io/providers/rednote-xiaohongshu/](https://apis.io/providers/rednote-xiaohongshu/).
 
